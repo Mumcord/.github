@@ -1,0 +1,141 @@
+/* Shared look of the profile images: the mumcord.app home page (Archivo, deep violet, peach stickers). */
+@font-face {
+  font-family: "Archivo";
+  src: url("fonts/archivo-latin-wdth-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+}
+
+:root {
+  --bg: #17113c;
+  --bg-2: #211a52;
+  --bg-3: #2a2163;
+  --line: rgb(246 240 232 / 0.1);
+  --text: #f6f0e8;
+  --muted: #b9b1d0;
+  --peach: #ffb08a;
+  --pink: #ff8fb8;
+  --violet: #a78bff;
+  --lilac: #d4abff;
+  --mint: #7ff2c9;
+  --sun: #ffe27a;
+  --ink: #1a0f3d;
+  --bezel: #0b0826;
+  --glow-a: #3a2aa6;
+  --glow-b: #2a1d77;
+}
+
+/* The light variant keeps the stickers and swaps the night sky for warm paper. */
+.light {
+  --bg: #fbf5ec;
+  --bg-2: #ffffff;
+  --bg-3: #efe6f7;
+  --line: rgb(26 15 61 / 0.12);
+  --text: #1a0f3d;
+  --muted: #4d4470;
+  --violet: #5b3fd6;
+  --glow-a: #e3d6ff;
+  --glow-b: #ffe1d1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: transparent;
+}
+
+body {
+  font-family: "Archivo", sans-serif;
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.canvas {
+  position: relative;
+  overflow: hidden;
+  border-radius: 28px;
+  background:
+    radial-gradient(1100px 640px at 78% 18%, var(--glow-a) 0%, transparent 60%),
+    radial-gradient(800px 560px at 0% 70%, var(--glow-b) 0%, transparent 60%),
+    var(--bg);
+}
+
+.title {
+  margin: 0;
+  font-stretch: 125%;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  line-height: 0.98;
+}
+
+.title em {
+  display: inline-block;
+  font-style: normal;
+  padding: 0.02em 0.16em 0.07em;
+  border-radius: 0.14em;
+  background: var(--peach);
+  color: var(--ink);
+  rotate: -2.5deg;
+  box-shadow: 0.07em 0.07em 0 var(--pink);
+}
+
+.tag {
+  display: inline-flex;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: var(--peach);
+  color: #2a1406;
+  font-size: 20px;
+  font-weight: 800;
+  rotate: -2deg;
+  box-shadow: 3px 3px 0 var(--pink);
+}
+
+.lead {
+  color: var(--muted);
+  font-size: 25px;
+  line-height: 1.45;
+}
+
+.sticker {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 18px;
+  border: 2px solid #120d33;
+  border-radius: 14px;
+  color: var(--ink);
+  font-size: 21px;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 5px 5px 0 var(--bezel);
+}
+
+.spark {
+  position: absolute;
+  width: var(--w, 20px);
+  aspect-ratio: 1;
+  background: var(--c, var(--peach));
+  clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
+}
+
+.phone {
+  position: absolute;
+  width: 230px;
+  padding: 9px;
+  border-radius: 38px;
+  background: var(--bezel);
+  box-shadow: 0 30px 60px -20px rgb(0 0 0 / 0.6), 0 0 0 1px rgb(255 255 255 / 0.08);
+}
+
+.phone img {
+  display: block;
+  width: 100%;
+  border-radius: 30px;
+}

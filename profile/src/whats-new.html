@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mumcord profile: what's new</title>
+<link rel="stylesheet" href="common.css">
+<script src="theme.js"></script>
+<style>
+  .canvas {
+    width: 1600px;
+    height: 600px;
+    padding: 64px 80px;
+  }
+  .head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+  }
+  .title {
+    margin-top: 22px;
+    font-size: 64px;
+  }
+  .date {
+    color: var(--muted);
+    font-size: 22px;
+    font-weight: 600;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr 1fr 1fr;
+    gap: 28px;
+    margin-top: 52px;
+  }
+  .card {
+    min-height: 250px;
+    padding: 28px 28px 30px;
+    border: 2px solid #120d33;
+    border-radius: 22px;
+    color: var(--ink);
+    box-shadow: 6px 6px 0 var(--bezel);
+  }
+  .card:nth-child(1) { background: var(--peach); rotate: -1.5deg; }
+  .card:nth-child(2) { background: var(--mint); rotate: 1deg; }
+  .card:nth-child(3) { background: var(--lilac); rotate: -1deg; }
+  .card:nth-child(4) { background: var(--sun); rotate: 1.5deg; }
+  .big {
+    font-size: 96px;
+    font-weight: 900;
+    font-stretch: 125%;
+    line-height: 0.9;
+  }
+  h2 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 900;
+    font-stretch: 115%;
+    line-height: 1.05;
+    text-transform: uppercase;
+  }
+  p {
+    margin: 16px 0 0;
+    font-size: 20px;
+    line-height: 1.4;
+    font-weight: 500;
+  }
+  code {
+    padding: 1px 6px;
+    border-radius: 6px;
+    background: rgb(26 15 61 / 0.12);
+    font-family: ui-monospace, monospace;
+    font-size: 0.95em;
+  }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <span class="spark" style="right: 3%; top: 8%; --w: 24px; --c: var(--mint)"></span>
+  <span class="spark" style="left: 48%; top: 10%; --w: 14px"></span>
+  <div class="head">
+    <div>
+      <span class="tag">New in Mumcord</span>
+      <h1 class="title">Version <em>0.12.0</em> is out</h1>
+    </div>
+    <span class="date">Released 5 December 2026</span>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <div class="big">37</div>
+      <h2>Languages</h2>
+      <p>Ten new ones, among them Japanese, Korean, Turkish and Ukrainian.</p>
+    </div>
+    <div class="card">
+      <h2>Emoji picker</h2>
+      <p>Search in your language, recently used emoji and one skin tone for all. Type <code>:thu</code> for a suggestion.</p>
+    </div>
+    <div class="card">
+      <h2>Other apps step back</h2>
+      <p>Music, games and browsers get quieter while someone in your voice channel talks. Off by default.</p>
+    </div>
+    <div class="card">
+      <h2>Smoother voice</h2>
+      <p>Voice is sent as real-time traffic, so a big download no longer makes it lag as easily.</p>
+    </div>
+  </div>
+</div>
+</body>
+</html>

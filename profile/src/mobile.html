@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mumcord profile: phone app</title>
+<link rel="stylesheet" href="common.css">
+<script src="theme.js"></script>
+<style>
+  .canvas {
+    width: 1600px;
+    height: 620px;
+  }
+  .copy {
+    position: absolute;
+    left: 700px;
+    top: 0;
+    bottom: 0;
+    width: 820px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .title {
+    margin-top: 24px;
+    font-size: 56px;
+    line-height: 1.08;
+  }
+  .lead {
+    margin: 26px 0 0;
+    max-width: 30em;
+  }
+  .stores {
+    display: flex;
+    gap: 18px;
+    margin-top: 36px;
+  }
+  .store {
+    padding: 16px 24px;
+    border-radius: 18px;
+    background: var(--bg-3);
+    font-size: 19px;
+    color: var(--muted);
+  }
+  .store b {
+    display: block;
+    margin-bottom: 4px;
+    color: var(--text);
+    font-size: 24px;
+    font-weight: 800;
+  }
+  .p1 { left: 110px; top: 70px; rotate: -6deg; }
+  .p2 { left: 370px; top: 120px; rotate: 5deg; }
+  .s1 { left: 70px; top: 40px; background: var(--mint); rotate: 4deg; }
+  .s2 { left: 420px; top: 530px; background: var(--peach); rotate: -3deg; }
+</style>
+</head>
+<body>
+<div class="canvas">
+  <span class="spark" style="left: 3%; top: 8%; --w: 22px; --c: var(--pink)"></span>
+  <span class="spark" style="right: 4%; top: 12%; --w: 26px"></span>
+  <span class="spark" style="right: 30%; bottom: 8%; --w: 14px; --c: var(--lilac)"></span>
+  <div class="phone p1"><img data-shot="shots/phone-{theme}.png" alt=""></div>
+  <div class="phone p2"><img src="shots/phone-ios-dark.png" alt=""></div>
+  <span class="sticker s1">Android</span>
+  <span class="sticker s2">iPhone and iPad</span>
+  <div class="copy">
+    <span class="tag" style="width: fit-content">Mumcord on your phone</span>
+    <h1 class="title">Your server, <em>in your pocket</em></h1>
+    <p class="lead">Channels, voice, chat and streams like on the desktop, on any standard Mumble server.</p>
+    <div class="stores">
+      <div class="store"><b>Google Play</b>Android 12 and newer</div>
+      <div class="store"><b>TestFlight beta</b>iOS 17 and newer</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
